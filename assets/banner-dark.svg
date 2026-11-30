@@ -57,6 +57,6 @@
     <text x="600" y="178" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="92" letter-spacing="14" fill="url(#holo)" filter="url(#glow)">WI114M
       <animate attributeName="opacity" values="0.82;1;0.82" dur="4s" repeatCount="indefinite"/>
     </text>
-    <text x="600" y="226" text-anchor="middle" font-family="Consolas,'SF Mono','Courier New',monospace" font-size="19" letter-spacing="5" fill="#b8a4ff">JAVA · ANDROID · LINKUP</text>
+    <text x="600" y="226" text-anchor="middle" font-family="Consolas,'SF Mono','Courier New',monospace" font-size="19" letter-spacing="2" fill="#b8a4ff">java and android, mostly after midnight</text>
   </g>
 </svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#120a26"/><stop offset="1" stop-color="#1c1038"/></linearGradient>
+    <linearGradient id="bub" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8f74ff"/><stop offset="1" stop-color="#2f7bff"/></linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter>
+  </defs>
+  <rect x="1" y="1" width="1198" height="258" rx="26" fill="url(#g)" stroke="#3a2a6b" stroke-width="2"/>
+  <circle cx="170" cy="130" r="90" fill="#7b5cff" opacity="0.35" filter="url(#soft)"/>
+  <!-- знак LinkUp: бульбашка на нахиленій орбіті з супутником -->
+  <g transform="translate(170 130)">
+    <ellipse rx="92" ry="30" transform="rotate(-18)" fill="none" stroke="#b8a4ff" stroke-width="3" opacity="0.55"/>
+    <path d="M-46 -38 h92 a20 20 0 0 1 20 20 v40 a20 20 0 0 1 -20 20 h-52 l-26 22 v-22 h-14 a20 20 0 0 1 -20 -20 v-40 a20 20 0 0 1 20 -20 z" fill="url(#bub)"/>
+    <circle cx="-22" cy="2" r="7" fill="#ffffff"/><circle cx="0" cy="2" r="7" fill="#ffffff" opacity="0.85"/><circle cx="22" cy="2" r="7" fill="#ffffff" opacity="0.7"/>
+    <path d="M-92 0 A92 30 0 0 0 92 0" transform="rotate(-18)" fill="none" stroke="#b8a4ff" stroke-width="3"/>
+    <circle cx="80" cy="-48" r="9" fill="#efe8ff"/>
+  </g>
+  <text x="360" y="104" font-size="54" font-weight="800" fill="#efe8ff">LinkUp</text>
+  <text x="360" y="146" font-size="22" fill="#b8a4ff">A messenger I build on my own, from the server to the app</text>
+  <rect x="360" y="176" width="108" height="38" rx="19" fill="#241a47" stroke="#3a2a6b"/><text x="414" y="201" text-anchor="middle" font-size="17" fill="#d9ceff">Windows</text><rect x="479.5" y="176" width="86" height="38" rx="19" fill="#241a47" stroke="#3a2a6b"/><text x="523" y="201" text-anchor="middle" font-size="17" fill="#d9ceff">Linux</text><rect x="578.0" y="176" width="108" height="38" rx="19" fill="#241a47" stroke="#3a2a6b"/><text x="632" y="201" text-anchor="middle" font-size="17" fill="#d9ceff">Android</text><rect x="697.5" y="176" width="128" height="38" rx="19" fill="#241a47" stroke="#3a2a6b"/><text x="762" y="201" text-anchor="middle" font-size="17" fill="#7d70a8">Web, soon</text>
+</svg>
