@@ -36,8 +36,37 @@ When the power goes out, Android phones nearby pass messages to each other over 
 
 <br>
 
+### Also building
+
+**[Visor](https://github.com/wi114m/Visor)** · C#
+A Rainmeter-style app for Windows: a functional notch at the top of the screen, desktop widgets, an ASCII live wallpaper and Jarvis, a voice assistant. Idles at about 0.1% CPU and 15 MB of RAM.
+
+<p align="center">
+  <a href="https://github.com/wi114m/Visor">
+    <img src="https://raw.githubusercontent.com/wi114m/Visor/main/docs/screenshots/desktop.png" width="100%" alt="Visor">
+  </a>
+</p>
+
+**[bucketfold](https://github.com/wi114m/bucketfold)** · C++
+Opens S3-compatible buckets (Backblaze B2, Cloudflare R2, MinIO, AWS) as normal folders in Windows Explorer.
+
+<br>
+
 I'm a Software Engineering student from Ukraine 🇺🇦 and I write mostly Java, sometimes C++ and C#.
 I like finishing what I start, from the backend to the release.
+
+<br>
+
+### 💼 Open for freelance
+
+- Telegram bots
+- Java desktop apps (JavaFX) and Android apps
+- Windows tools in C# and C++
+- Backend on Supabase / PostgreSQL
+- Arduino and electronics with code
+
+[![Telegram](https://img.shields.io/badge/Telegram-@l7u60-7b5cff?style=flat-square&logo=telegram&logoColor=white)](https://t.me/l7u60)
+[![Email](https://img.shields.io/badge/Email-evgen.rabykha@gmail.com-7b5cff?style=flat-square&logo=gmail&logoColor=white)](mailto:evgen.rabykha@gmail.com)
 
 <details>
 <summary><b>🐺 night shift</b></summary>
