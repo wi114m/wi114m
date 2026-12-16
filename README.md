@@ -38,7 +38,7 @@ When the power goes out, Android phones nearby pass messages to each other over 
 
 ### Also building
 
-**[Visor](https://github.com/wi114m/Visor)** · C#
+**[Visor](https://github.com/wi114m/Visor)** · C#<br>
 A Rainmeter-style app for Windows: a functional notch at the top of the screen, desktop widgets, an ASCII live wallpaper and Jarvis, a voice assistant. Idles at about 0.1% CPU and 15 MB of RAM.
 
 <p align="center">
@@ -47,7 +47,10 @@ A Rainmeter-style app for Windows: a functional notch at the top of the screen, 
   </a>
 </p>
 
-**[bucketfold](https://github.com/wi114m/bucketfold)** · C++
+**[FazbearFrightsBot](https://github.com/wi114m/FazbearFrightsBot)** · Java<br>
+Telegram bot that downloads video and music from TikTok, Instagram, YouTube and more, with converters, stickers and a Mafia game. Runs on a home server and survives power cuts. Try it: [@FazbearFrightsBot](https://t.me/FazbearFrightsBot)
+
+**[bucketfold](https://github.com/wi114m/bucketfold)** · C++<br>
 Opens S3-compatible buckets (Backblaze B2, Cloudflare R2, MinIO, AWS) as normal folders in Windows Explorer.
 
 <br>
